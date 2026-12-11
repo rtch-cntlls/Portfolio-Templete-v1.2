@@ -1,9 +1,9 @@
-import HelloWorld from '../assets/images/pfp.jpg';
+import HelloWorld from '../assets/profile-placeholder.jpg';
 
 export const aboutData = {
-    title: 'Designing systems. Developing experiences.',
+    title: 'Placeholder Title Goes Here.',
     paragraphs: [
-        "Information Technology graduate specializing in full-stack web development with a strong focus on frontend design. Experienced in building fast, responsive websites, and connecting them to reliable backend systems. Skilled at turning designs into clean, accessible code that works seamlessly for users. A dedicated developer who bridges the gap between beautiful visual design and solid technical performance to build great web applications.",
+        "Placeholder bio paragraph describing your background, specialization, and core development skills. Replace this text with a concise overview of your experience, technical strengths, and what you enjoy building.",
     ],
     image: HelloWorld,
     imageAlt: 'Profile Image'

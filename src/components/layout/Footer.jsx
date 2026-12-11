@@ -26,11 +26,11 @@ export default function Footer() {
   ];
 
   const socialLinks = [
-    { icon: <FaGithub size={16} />, href: 'https://github.com/rtch-cntlls', label: 'GitHub' },
-    { icon: <FaLinkedinIn size={16} />, href: 'https://linkedin.com/in/rtch-cntlls-314543419', label: 'LinkedIn' },
-    { icon: <FaFacebookF size={16} />, href: 'https://facebook.com', label: 'Facebook' },
-    { icon: <FaInstagram size={16} />, href: 'https://instagram.com', label: 'Instagram' },
-    { icon: <FaTiktok size={16} />, href: 'https://tiktok.com', label: 'TikTok' },
+    { icon: <FaGithub size={16} />, href: '', label: 'GitHub' },
+    { icon: <FaLinkedinIn size={16} />, href: '', label: 'LinkedIn' },
+    { icon: <FaFacebookF size={16} />, href: '', label: 'Facebook' },
+    { icon: <FaInstagram size={16} />, href: '', label: 'Instagram' },
+    { icon: <FaTiktok size={16} />, href: '', label: 'TikTok' },
   ];
 
   return (
@@ -47,7 +47,7 @@ export default function Footer() {
             >
               <h3 className="fw-bold mb-3 tracking-tight">Let's Build Together.</h3>
               <p className="small text-secondary mb-4" style={{ maxWidth: '400px' }}>
-                Crafting performant, accessible, and user-centric web applications from Cebu City to the world. Always open to interesting conversations and ideas.
+                Crafting performant, accessible, and user-centric web applications from (your city) to the world. Always open to interesting conversations and ideas.
               </p>
               
               <div className="d-flex align-items-center gap-2">
@@ -128,7 +128,7 @@ export default function Footer() {
 
         <div className="pt-4 border-top border-secondary border-opacity-25 d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
           <p className="small font-monospace mb-0 text-secondary">
-            &copy; {currentYear} Rtch Cntlls
+            &copy; {currentYear} Portfolio Templete
           </p>
 
           <div className="d-flex align-items-center gap-4">

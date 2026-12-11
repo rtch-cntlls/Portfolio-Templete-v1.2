@@ -7,19 +7,19 @@ export default function Content({ isDarkMode, currentText }) {
     {
       id: 'clients',
       icon: <HiSparkles />,
-      value: '5+',
+      value: '100+',
       label: 'Satisfied Clients',
     },
     {
       id: 'projects',
       icon: <HiBriefcase />,
-      value: '10+',
+      value: '100+',
       label: 'Completed Projects',
     },
     {
       id: 'tech-stack',
       icon: <HiCommandLine />,
-      value: '20+',
+      value: '100+',
       label: 'Technologies',
     },
   ];
@@ -71,13 +71,13 @@ export default function Content({ isDarkMode, currentText }) {
         transition={{ duration: 0.8, delay: 0.2, type: 'spring', stiffness: 200, damping: 20 }}
       >
         <h1 className="m-0">
-          <span className="r">R</span>
-          <span className="me-4 tch">ItchIe</span>
-          <span className="c">Ca</span>
-          <span className="n">n</span>
-          <span className="tl">tIl</span>
-          <span className="l">l</span>
-          <span className="s">as</span>
+          <span className="r">F</span>
+          <span className="me-4 tch">IrstName</span>
+          <span className="c">La</span>
+          <span className="n">s</span>
+          <span className="tl">tNa</span>
+          <span className="l">m</span>
+          <span className="s">e</span>
         </h1>
       </motion.div>
 
@@ -88,12 +88,6 @@ export default function Content({ isDarkMode, currentText }) {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.4, ease: 'easeOut' }}
           >
-            {/* <span className="full"><span className="f">F</span>Ull</span>
-            <span className="stack me-2">stack</span>
-            <span className="developer ms-2">
-              <span className="d">D</span>
-              eveloper
-            </span> */}
             <span className=' tracking-tight text-uppercase'>Full-Stack Developer</span>
           </motion.div>
 
@@ -103,8 +97,6 @@ export default function Content({ isDarkMode, currentText }) {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.6, ease: 'easeOut' }}
           >
-            {/* <span className={`and me-1 ${isDarkMode ? 'text-light' : ''}`}>&</span>
-            <span className="ui">UI/UX</span> */}
             <span className='tracking-tight'> & UI/UX</span>
             <motion.span 
               className="designer-selected-wrapper ms-2 d-inline-block"
@@ -128,7 +120,7 @@ export default function Content({ isDarkMode, currentText }) {
       </div>
 
       <p className={`lead mb-4 mx-auto mx-lg-0 hero-lead-text ${isDarkMode ? 'text-light opacity-75' : 'text-muted'}`}>
-        I build exceptional, high-performing digital experiences, clean web interfaces, and robust backend systems with modern technologies.
+        Placeholder intro statement summarizing your core expertise, focus areas, and the value you bring to projects.
       </p>
 
       <motion.div

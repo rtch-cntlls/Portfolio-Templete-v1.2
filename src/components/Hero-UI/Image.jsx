@@ -1,7 +1,7 @@
 import { HiOutlineMail } from 'react-icons/hi';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { motion } from 'framer-motion';
-import AvatarImg from '../../assets/images/pfp.jpg';
+import AvatarImg from '../../assets/profile-placeholder.jpg';
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -104,14 +104,14 @@ export default function Image({ isDarkMode }) {
 
               <motion.a
                 variants={itemVariants}
-                href="mailto:your.rtchcntlls@gmail.com"
+                href=""
                 className={`btn btn-sm ${isDarkMode ? 'btn-outline-light' : 'btn-outline-dark'} flex-grow-1 d-flex align-items-center justify-content-center gap-1 fw-bold font-monospace shadow-sm`}
                 title="Email Me" >
                 <HiOutlineMail size={16} /> Email
               </motion.a>
               <motion.a
                 variants={itemVariants}
-                href="https://linkedin.com/in/rtch-cntlls-314543419"
+                href=""
                 target="_blank"
                 rel="noopener noreferrer"
                 className={`btn btn-sm ${isDarkMode ? 'btn-outline-light' : 'btn-outline-dark'} flex-grow-1 d-flex align-items-center justify-content-center gap-1 fw-bold font-monospace shadow-sm`}
@@ -120,7 +120,7 @@ export default function Image({ isDarkMode }) {
               </motion.a>
               <motion.a
                 variants={itemVariants}
-                href="https://github.com/rtch-cntlls"
+                href=""
                 target="_blank"
                 rel="noopener noreferrer"
                 className={`btn btn-sm ${isDarkMode ? 'btn-outline-light' : 'btn-outline-dark'} flex-grow-1 d-flex align-items-center justify-content-center gap-1 fw-bold font-monospace shadow-sm`}

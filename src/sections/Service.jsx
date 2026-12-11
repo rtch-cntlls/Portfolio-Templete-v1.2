@@ -106,10 +106,10 @@ export default function Services() {
                                             <div className={`d-flex align-items-center justify-content-between px-3 py-2 border-bottom ${isDarkMode ? 'border-secondary border-opacity-25' : 'border-light'}`}>
                                                 <div className="d-flex align-items-center gap-2">
                                                     <div className="rounded-circle bg-gradient bg-primary text-white d-flex align-items-center justify-content-center fw-bold profile-avatar">
-                                                        RC
+                                                        S
                                                     </div>
                                                     <div>
-                                                        <h6 className={`mb-0 profile-handle text-uppercase ${isDarkMode ? 'text-light' : 'text-dark'}`}>RtchCntlls</h6>
+                                                        <h6 className={`mb-0 profile-handle text-uppercase ${isDarkMode ? 'text-light' : 'text-dark'}`}>Service</h6>
                                                     </div>
                                                 </div>
                                                 <span className="text-muted fw-bold">&#8230;</span>

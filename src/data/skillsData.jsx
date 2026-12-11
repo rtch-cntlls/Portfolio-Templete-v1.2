@@ -8,11 +8,11 @@ import VercelIcon from '../assets/icons/Vercel.PNG';
 import GPTIcon from '../assets/icons/GPT.PNG';
 import GeminiIcon from '../assets/icons/Gemini.PNG';
 
-import SampleWebsiteImg from '../assets/images/development.png';
-import DesignBgImg from '../assets/images/wireframe.png';
-import ResponsiveMockupImg from '../assets/images/responsive.png';
-import EditSample1 from '../assets/icons/Capcut.png';
-import EditSample2 from '../assets/icons/Canva.PNG';
+import SampleWebsiteImg from '../assets/profile-placeholder.jpg';
+import DesignBgImg from '../assets/profile-placeholder.jpg';
+import ResponsiveMockupImg from '../assets/profile-placeholder.jpg';
+import EditSample1 from '../assets/profile-placeholder.jpg';
+import EditSample2 from '../assets/profile-placeholder.jpg';
 
 import { 
     FaReact, FaJs, FaBootstrap, FaHtml5, FaCss3Alt, FaGitAlt, FaGithub, 
@@ -24,30 +24,30 @@ import {
 
 export const TIMELINE_SKILLS = [
     {
-        title: "Web Development",
+        title: "Skill Title 1",
         icon: <FaCode className="text-primary fs-5" />,
-        description: "Building responsive, modern, and high-performance web applications with frontend and backend frameworks.",
+        description: "Placeholder description for your first skill area, summarizing key capabilities and tools.",
         tags: ["React", "Next.js", "PHP", "Laravel", "SQL"],
         previewImage: SampleWebsiteImg
     },
     {
-        title: "Web Design",
+        title: "Skill Title 2",
         icon: <FaPaintBrush className="text-warning fs-5" />,
-        description: "Creating clean user interfaces, wireframes, and design systems focused on seamless user experiences.",
+        description: "Placeholder description for your second skill area, highlighting design or workflow strengths.",
         tags: ["Figma", "UI/UX", "Prototyping", "Bootstrap"],
         bgImage: DesignBgImg
     },
     {
-        title: "Responsive Design",
+        title: "Skill Title 3",
         icon: <FaMobileAlt className="text-success fs-5" />,
-        description: "Ensuring web interfaces adapt fluidly across desktop, tablet, and mobile displays with clean CSS structures.",
+        description: "Placeholder description for your third skill area, outlining technical focus and deliverables.",
         tags: ["CSS3", "Flexbox/Grid", "Media Queries"],
         overlapImage: ResponsiveMockupImg
     },
     {
-        title: "Basic Editing Skills",
+        title: "Skill Title 4",
         icon: <FaVideo className="text-danger fs-5" />,
-        description: "Crafting graphic assets, promotional visuals, and short-form video content for web integration.",
+        description: "Placeholder description for your fourth skill area, detailing supporting tools and creative output.",
         tags: ["Canva", "CapCut"],
         scatterImages: [
             { src: EditSample1, invertInDarkMode: true },
