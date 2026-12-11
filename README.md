@@ -1,6 +1,5 @@
-# Personal Portfolio v1.2
+# Portfolio Templete v1.2
 
-![Portfolio Preview](./public/image.png)
 ![Portfolio Preview](./public/readme.jpeg)
 
 A modern, responsive personal portfolio built with React 19 and Vite, featuring smooth animations, client-side routing, and clean UI components.
